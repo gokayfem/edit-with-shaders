@@ -1,4 +1,4 @@
-# Multi Image Editing with Shaders
+# Edit with Shaders
 
 A reusable agent skill for editing photographs with WebGL2 fragment shaders. Combine a base and a donor, calibrate their geometry, and change lighting, optics and material on the GPU. The included Afterglass darkroom contains five two-image studies, five single-image studies and three earlier experiments.
 
@@ -9,7 +9,7 @@ A reusable agent skill for editing photographs with WebGL2 fragment shaders. Com
 In Claude Code, an account with access to the private repository can install the plugin with these commands.
 
 ```text
-/plugin marketplace add gokayfem/multi-image-editing-with-shaders
+/plugin marketplace add gokayfem/edit-with-shaders
 /plugin install multi-image-editing-with-shaders@multi-image-editing-with-shaders
 ```
 
