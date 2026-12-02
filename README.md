@@ -6,7 +6,7 @@ A reusable agent skill for editing photographs with WebGL2 fragment shaders. Com
 
 ## Release film
 
-[Watch Multi Image Editing with Shaders](release/multi-image-editing-with-shaders-1080p.mp4?raw=1) · [View the poster](release/multi-image-editing-with-shaders-poster.jpg)
+[Watch Multi Image Editing with Shaders](release/multi-image-editing-with-shaders-1080p.mp4?raw=1) · [Download the thumbnail](release/multi-image-editing-with-shaders-thumbnail.jpg) · [View the poster](release/multi-image-editing-with-shaders-poster.jpg)
 
 The 50-second film starts with a lightning-lit sculpture, breaks the scene into its two source photographs and shows the shader placing the bust on the wet plinth. Four more two-image edits and five single-image edits follow, captured directly from WebGL2.
 
