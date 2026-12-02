@@ -6,7 +6,14 @@ A reusable agent skill for editing photographs with WebGL2 fragment shaders. Com
 
 ## Use the skill
 
-Copy `skills/multi-image-editing-with-shaders` into your project’s `.claude/skills/` directory for Claude Code, or into `~/.codex/skills/` for Codex. The [skill](skills/multi-image-editing-with-shaders/SKILL.md) includes runnable GLSL and a guide to fitting each operator to a new composition.
+In Claude Code, an account with access to the private repository can install the plugin with these commands.
+
+```text
+/plugin marketplace add gokayfem/multi-image-editing-with-shaders
+/plugin install multi-image-editing-with-shaders@multi-image-editing-with-shaders
+```
+
+For a folder-based install, copy `skills/multi-image-editing-with-shaders` into your project’s `.claude/skills/` directory for Claude Code, or into `~/.codex/skills/` for Codex. The [skill](skills/multi-image-editing-with-shaders/SKILL.md) includes runnable GLSL and a guide to fitting each operator to a new composition.
 
 Example request: “Use multi-image-editing-with-shaders to place this sculpture on the wet plinth, match the lightning, and export a full-resolution PNG.”
 

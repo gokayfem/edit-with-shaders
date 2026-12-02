@@ -1,0 +1,9 @@
+{
+  "name": "multi-image-editing-with-shaders",
+  "version": "0.1.0",
+  "description": "Localized photographic editing with two source textures and WebGL2 fragment shaders.",
+  "author": {
+    "name": "gokayfem"
+  },
+  "repository": "https://github.com/gokayfem/multi-image-editing-with-shaders"
+}

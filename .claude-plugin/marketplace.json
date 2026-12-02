@@ -1,0 +1,14 @@
+{
+  "name": "multi-image-editing-with-shaders",
+  "owner": {
+    "name": "gokayfem"
+  },
+  "plugins": [
+    {
+      "name": "multi-image-editing-with-shaders",
+      "source": "./",
+      "description": "Localized photographic editing with two source textures and WebGL2 fragment shaders."
+    }
+  ],
+  "description": "A photographic shader-editing skill for Claude Code."
+}
