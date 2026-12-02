@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Afterglass — Shader darkroom</title><style>__FONTS__
+__CSS__</style></head>
+<body><header><div class="brand"><i class="mark" aria-hidden="true"></i><b>Afterglass</b><span>Shader darkroom</span></div>
+<div class="actions"><button id="returnImage" hidden>My image</button><label class="openBtn" for="file">Open image <span aria-hidden="true">↗</span></label><input type="file" id="file" accept="image/*"><button class="export" id="export">Export PNG <span aria-hidden="true">↓</span></button></div></header>
+<main><section class="bench" aria-label="Image viewport">
+<div class="picture" id="picture"><canvas id="canvas" aria-label="Shader editing canvas"></canvas><div class="wipeline" id="wipeline" hidden><span>↔</span></div><div id="cursor" hidden></div><div class="issue" id="issue" role="alert" hidden></div></div>
+<div class="monitor"><div class="switch" aria-label="Preview mode"><button data-view="1" id="baseView">Original</button><button data-view="4" id="donorView" hidden>Source B</button><button data-view="2">Wipe</button><button data-view="0" aria-pressed="true">Edit</button><button data-view="3">Matte</button></div><span class="meta" id="size">1920 × 1080</span></div>
+<div class="wipeControl" id="wipeControl" hidden><label for="wipe">Wipe position</label><input id="wipe" type="range" min="0" max="100" value="50"></div>
+</section>
+<aside><div class="titlearea"><div id="effectControls" hidden><label for="effectChoice">Material</label><select id="effectChoice"><option value="0">Obsidian &amp; gold</option><option value="1">Accretion disk</option><option value="2">Morpho scales</option></select></div><div class="eyebrow" id="category"></div><h1 id="name">Perihelion</h1><p id="desc"></p></div>
+<div class="inputpair" id="inputPair" hidden><div class="inputthumb"><img id="baseThumb" alt=""><div><small>Base</small><span id="baseName"></span></div></div><div class="inputthumb"><img id="donorThumb" alt=""><div><small>Source B</small><span id="donorName"></span></div></div>
+<div class="donorActions"><label for="donorFile">Replace B ↗</label><input id="donorFile" type="file" accept="image/*"><button id="restoreDonor" class="textBtn" hidden>Restore source B</button></div></div>
+<div class="controlblock"><div class="labelrow"><label for="strength">Mix</label><output id="mixval">100%</output></div><input type="range" id="strength" min="0" max="100" value="100">
+<div class="labelrow"><label for="phase" id="phaseLabel">Orbit</label><output id="phaseval"></output></div><input type="range" id="phase" min="0" max="100" value="43"></div>
+<div class="controlblock"><div class="labelrow"><span>Selection</span><button class="textBtn" id="reset">Reset</button></div>
+<div class="toolrow"><button data-tool="view" aria-pressed="true">View</button><button data-tool="add">Paint</button><button data-tool="erase">Erase</button><button data-tool="place" id="place">Place lens</button><button data-tool="position" id="position" hidden>Position</button></div>
+<div id="brushControls" hidden><div class="labelrow"><label for="radius">Brush radius</label><output id="radiusval">4%</output></div><input id="radius" type="range" min="0.5" max="15" step="0.5" value="4"><button class="textBtn" id="undo">Undo stroke</button></div>
+<div id="zoneControls" hidden><div class="labelrow"><label for="zoneScale">Scale</label><output id="scaleOut">100%</output></div><input id="zoneScale" type="range" min="35" max="200" value="100"></div><div id="lensControls" hidden><div class="labelrow"><label for="lensRadius">Lens radius</label><output id="lensval"></output></div><input id="lensRadius" type="range" min="2" max="36" step=".1" value="13"></div>
+<p class="hint" id="hint"></p></div>
+<div class="source"><i></i><span id="sourceLabel">Seedream 5.5 original · Local WebGL2 edit</span></div>
+</aside>
+<section class="archive" aria-label="Scene studies"><div class="archiveHead"><h2>Studies</h2><div class="groupSwitch" aria-label="Study collection"><button data-group="multi">Two images · 5</button><button data-group="single">One image · 5</button><button data-group="original">First studies · 3</button></div></div><div class="cards" id="cards"></div></section>
+</main><script id="bundle" type="application/json">__BUNDLE__</script><script>__JS__</script></body></html>

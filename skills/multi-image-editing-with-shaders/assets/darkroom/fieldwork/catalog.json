@@ -1,0 +1,282 @@
+[
+  {
+    "id": "stormfigure",
+    "name": "Storm Figure",
+    "base": "storm",
+    "donor": "reliquary",
+    "material": "Sculpture transplant",
+    "phase": "Lightning",
+    "desc": "Set the original marble bust on the empty plinth and relight the stone under the lightning.",
+    "zone": [
+      0.52125,
+      0.4666666666666667,
+      0.1125,
+      0.2733333333333333
+    ],
+    "panel": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "initial": 65,
+    "category": "Two-image study"
+  },
+  {
+    "id": "nightpassage",
+    "name": "Night Passage",
+    "base": "rime",
+    "donor": "aurora",
+    "material": "Window replacement",
+    "phase": "Glass reflection",
+    "desc": "Carry the aurora through the sleeper-car window. The compartment stays in its own light.",
+    "zone": [
+      0.4625,
+      0.4222222222222222,
+      0.28125,
+      0.37777777777777777
+    ],
+    "panel": [
+      1.142260782,
+      -0.266068776,
+      -0.472501448,
+      0.0,
+      1.168925002,
+      -0.0,
+      -0.207034767,
+      0.009260799,
+      1.0
+    ],
+    "initial": 58,
+    "category": "Two-image study"
+  },
+  {
+    "id": "borrowedsky",
+    "name": "Borrowed Sky",
+    "base": "visor",
+    "donor": "fault",
+    "material": "Curved reflection",
+    "phase": "Reflection angle",
+    "desc": "Reflect the volcanic landscape in the astronaut\u2019s curved visor, under its existing scratches and highlights.",
+    "zone": [
+      0.465,
+      0.36444444444444446,
+      0.11875,
+      0.19111111111111112
+    ],
+    "panel": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "initial": 61,
+    "category": "Two-image study"
+  },
+  {
+    "id": "double",
+    "name": "Treeline",
+    "base": "profile",
+    "donor": "forest",
+    "material": "Double exposure",
+    "phase": "Exposure",
+    "desc": "Expose a misty spruce forest inside the portrait silhouette.",
+    "zone": [
+      0.535,
+      0.5177777777777778,
+      0.27875,
+      0.4866666666666667
+    ],
+    "panel": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "initial": 72,
+    "category": "Two-image study"
+  },
+  {
+    "id": "cyanotype",
+    "name": "Contact Print",
+    "base": "paper",
+    "donor": "fern",
+    "material": "Botanical printing",
+    "phase": "Development",
+    "desc": "Contact-print the fern in Prussian blue on the paper, retaining its grain and the shadow across the desk.",
+    "zone": [
+      0.5375,
+      0.5111111111111111,
+      0.3375,
+      0.36666666666666664
+    ],
+    "panel": [
+      1.660423339,
+      0.689871228,
+      -0.048213959,
+      -0.281433509,
+      2.071117764,
+      0.510067593,
+      -0.154083987,
+      -0.657222671,
+      1.0
+    ],
+    "initial": 78,
+    "category": "Two-image study"
+  },
+  {
+    "id": "copperline",
+    "name": "Copperline",
+    "base": "copperline",
+    "donor": null,
+    "material": "Automotive finish",
+    "phase": "Burnish",
+    "desc": "Trade the coupe\u2019s cobalt lacquer for hammered copper while retaining the garage reflections.",
+    "zone": [
+      0.5,
+      0.5488888888888889,
+      0.355,
+      0.18888888888888888
+    ],
+    "panel": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "initial": 69,
+    "category": "Single-image study"
+  },
+  {
+    "id": "rime",
+    "name": "Rime",
+    "base": "rime",
+    "donor": null,
+    "material": "Crystal growth",
+    "phase": "Frost growth",
+    "desc": "Grow branching crystals inward from the edges of the train window.",
+    "zone": [
+      0.4625,
+      0.4222222222222222,
+      0.28125,
+      0.37777777777777777
+    ],
+    "panel": [
+      1.142260782,
+      -0.266068776,
+      -0.472501448,
+      0.0,
+      1.168925002,
+      -0.0,
+      -0.207034767,
+      0.009260799,
+      1.0
+    ],
+    "initial": 68,
+    "category": "Single-image study"
+  },
+  {
+    "id": "fault",
+    "name": "Fault Line",
+    "base": "fault",
+    "donor": null,
+    "material": "Volcanic flow",
+    "phase": "Heat",
+    "desc": "Open a branching lava channel down the volcanic slope, with a hot core and a cooling crust.",
+    "zone": [
+      0.48625,
+      0.5044444444444445,
+      0.35,
+      0.2577777777777778
+    ],
+    "panel": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "initial": 76,
+    "category": "Single-image study"
+  },
+  {
+    "id": "tideline",
+    "name": "Living Tide",
+    "base": "tideline",
+    "donor": null,
+    "material": "Bioluminescence",
+    "phase": "Emission",
+    "desc": "Light the breaking wave crests with blue-green bioluminescence.",
+    "zone": [
+      0.5,
+      0.5577777777777778,
+      0.5225,
+      0.4022222222222222
+    ],
+    "panel": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "initial": 75,
+    "category": "Single-image study"
+  },
+  {
+    "id": "aperture",
+    "name": "Aperture",
+    "base": "aperture",
+    "donor": null,
+    "material": "Optical mechanism",
+    "phase": "Iris opening",
+    "desc": "Replace the iris with overlapping brass aperture blades underneath the original catchlights.",
+    "zone": [
+      0.5025,
+      0.48,
+      0.08,
+      0.14666666666666667
+    ],
+    "panel": [
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ],
+    "initial": 52,
+    "category": "Single-image study"
+  }
+]
